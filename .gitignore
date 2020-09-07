@@ -55,6 +55,7 @@ htmlcov/
 nosetests.xml
 coverage.xml
 *.cover
+temp_auto_push.bat
 .hypothesis/
 .pytest_cache/
 
@@ -112,3 +113,4 @@ dmypy.json
 
 # End of https://www.gitignore.io/api/python
 
+temp_interactive_push.bat
